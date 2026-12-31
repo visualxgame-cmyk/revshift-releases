@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "windows": {
+    "version": "",
+    "url": "",
+    "notes": "",
+    "bytes": 0,
+    "sha256": ""
+  },
+  "android": {
+    "version": "",
+    "url": "",
+    "notes": "",
+    "bytes": 0,
+    "sha256": ""
+  },
+  "ios": {
+    "version": "",
+    "url": "",
+    "notes": ""
+  }
+}
