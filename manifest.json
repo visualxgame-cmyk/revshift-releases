@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "windows": {
-    "version": "",
-    "url": "",
-    "notes": "",
-    "bytes": 0,
-    "sha256": ""
+    "version": "1.4.0",
+    "url": "https://github.com/visualxgame-cmyk/revshift-releases/releases/download/v1.4.0/REVSHIFT.zip",
+    "notes": "## REVSHIFT 1.4.0\r\n\r\n- Windows x64: extract `REVSHIFT.zip`, then run `REVSHIFT.exe`.\r\n- Android: install `REVSHIFT.apk` (version code 3). The APK retains the previous test signing key for in-place upgrades.\r\n- GitHub-based update distribution for Windows and Android.\r\n\r\nBoth builds completed successfully. Device gameplay testing is still pending.",
+    "bytes": 138679560,
+    "sha256": "6b4ffd3c18b6455438c87cd63fb9f0c43e958e1a9823b241959e45144c28c4a2"
   },
   "android": {
-    "version": "",
-    "url": "",
-    "notes": "",
-    "bytes": 0,
-    "sha256": ""
+    "version": "1.4.0",
+    "url": "https://github.com/visualxgame-cmyk/revshift-releases/releases/download/v1.4.0/REVSHIFT.apk",
+    "notes": "## REVSHIFT 1.4.0\r\n\r\n- Windows x64: extract `REVSHIFT.zip`, then run `REVSHIFT.exe`.\r\n- Android: install `REVSHIFT.apk` (version code 3). The APK retains the previous test signing key for in-place upgrades.\r\n- GitHub-based update distribution for Windows and Android.\r\n\r\nBoth builds completed successfully. Device gameplay testing is still pending.",
+    "bytes": 148148880,
+    "sha256": "8858fd6f1548a7092ab0ce1138f3782a3df5d3ee059f978c27e9526ff3d08674"
   },
   "ios": {
     "version": "",
