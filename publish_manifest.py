@@ -12,7 +12,7 @@ import urllib.request
 REPOSITORY = "visualxgame-cmyk/revshift-releases"
 API = f"https://api.github.com/repos/{REPOSITORY}"
 BRANCH = "main"
-FILES = {"windows": "REVSHIFT.zip", "android": "REVSHIFT.apk"}
+FILES = {"windows": "REVSHIFT.zip", "android": "REVSHIFT.apk", "linux": "REVSHIFT-linux.zip"}
 MAX_BYTES = 2 * 1024**3
 
 
